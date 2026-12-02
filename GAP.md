@@ -1,0 +1,17 @@
+# GAP, lean-quantum-magnetism
+
+One line per unproved hypothesis. Each line names a paper and a theorem, or the word open.
+
+- G1: The Heisenberg model ground state problem on the triangular lattice: the ground state of the spin 1/2 Heisenberg antiferromagnet on the triangular lattice, and the lowest energy on the 12 by 12 open cluster of the bench task triangular-heisenberg-mps. Source: open. The 120 degree order side is White and Chernyshev, Neel Order in Square and Triangular Lattice Heisenberg Models, Physical Review Letters 99 (2007). Status: stated in Lean as a recorded schema form, HeisenbergGroundStateStatement, with `TriangularEnergy` as a parameter, not proved. No lattice and no spin operator is built in this file.
+- G2: The pyrochlore ground state: the ground state of the spin 1/2 Heisenberg antiferromagnet on the pyrochlore lattice, and a rigorous lower bound on its ground state energy per site, the bench task heisenberg-pyrochlore-lb and the Commons problem PC-000454. Source: open. A rigorous Anderson type lower bound is Kranitz and Penc, Rigorous Anderson-type lower bounds on the ground-state energy of the pyrochlore Heisenberg antiferromagnet, Zeitschrift fuer Naturforschung A 81 (2026). Status: stated in Lean as a recorded schema form, HeisenbergGroundStateStatement, with `PyrochloreEnergy` as a parameter, not proved.
+- G3: The kagome spin liquid question: whether the ground state of the spin 1/2 kagome Heisenberg antiferromagnet, the Commons problem PC-000453, is a gapped spin liquid, a gapless Dirac spin liquid, or another phase. Source: Yan, Huse, and White, Spin-Liquid Ground State of the S = 1/2 Kagome Heisenberg Model, Science 332 (2011), and the kagome Heisenberg reviews. The phase question is open. Status: stated in Lean as a recorded schema form, KagomeGroundStateStatement, with `KagomeEnergy` as a parameter, not proved.
+- G4: The J1-J2 phase diagram: the ground state phases of the triangular lattice J1-J2 Heisenberg model as J2 / J1 varies, and the nature of the intermediate phase in the window 0.07 to 0.16, the Commons problem PC-000488. Source: open. Status: stated in Lean as a recorded schema form, J1J2Statement, with `IntermediatePhase` as a parameter, not proved.
+- G5: The operator layer: spin operators on a lattice Hilbert space, with the Heisenberg Hamiltonian as a sum over bonds of S_i dot S_j. Source: open in Lean. Status: not built here. No Hilbert space, no spin operator, and no lattice is defined in this file.
+- G6: The link from the recorded dimer class to the lattice model: that the recorded dot value and dimer energy of this file are the two-site case of the lattice Heisenberg Hamiltonian built in G5. Source: open in Lean. Status: the recorded dimer algebra is proved in this file. The lattice link is not built here.
+
+## Non-claims
+
+- This library proves dimer algebra in the recorded class: the dot values at the triplet and the singlet, the dimer energies, the gap, the level order for each sign of J, the spin length squared at spin 1/2, and the scaling identity for N identical dimers.
+- It states the triangular and pyrochlore Heisenberg ground state class, the kagome ground state class, and the J1-J2 ground state class as recorded schema forms. It does not prove them.
+- It does not solve the bench tasks triangular-heisenberg-mps or heisenberg-pyrochlore-lb.
+- It does not build a spin operator or a lattice.
